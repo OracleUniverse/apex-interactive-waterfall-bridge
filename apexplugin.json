@@ -1,0 +1,60 @@
+{
+  "name": "Interactive Waterfall & Bridge Pro",
+  "version": "1.0.0",
+  "description": "Enterprise Interactive Waterfall & Variance Bridge Region Plug-in for Oracle APEX. Supports deterministic bridge math (START, INCREASE, DECREASE, SUBTOTAL, TOTAL), zero-crossing negative domain, 60 FPS pointer drag-and-drop reordering, 20-level undo, 3 polarity modes (Standard, Redwood Muted, Inverted Cost), native upright VERTICAL_RTL and HORIZONTAL orientations, per-segment variance filtering, right-click context menu, 1-click Retina PNG/SVG/CSV/JSON exports, strict CSP compliance, and Redwood Light/Dark integration.",
+  "keywords": [
+    "waterfall",
+    "bridge",
+    "chart",
+    "variance",
+    "financial",
+    "pnl",
+    "rtl",
+    "redwood",
+    "svg"
+  ],
+  "homepage": "https://g415fb1dbe9e5de-oracleuniverse.adb.ap-sydney-1.oraclecloudapps.com/ords/r/oracleverse/interactive-waterfall-bridge-chart/home",
+  "bugs": {
+    "url": "https://github.com/OracleUniverse/apex-interactive-waterfall-bridge/issues",
+    "email": "moh.alquraan@gmail.com"
+  },
+  "license": "Commercial",
+  "commercial": "Yes",
+  "author": {
+    "name": "Mohammad Taisir",
+    "email": "moh.alquraan@gmail.com",
+    "url": "https://www.linkedin.com/in/mohdq/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OracleUniverse/apex-interactive-waterfall-bridge.git"
+  },
+  "oracle": {
+    "versions": [
+      "19c",
+      "21c",
+      "23ai",
+      "26ai"
+    ],
+    "apex": {
+      "versions": [
+        "21.2",
+        "22.1",
+        "22.2",
+        "23.1",
+        "23.2",
+        "24.1",
+        "24.2",
+        "25.1",
+        "26.1",
+        "26.2"
+      ],
+      "plugin": {
+        "internalName": "XX_WATERFALL_PRO",
+        "type": "region",
+        "demo": "https://g415fb1dbe9e5de-oracleuniverse.adb.ap-sydney-1.oraclecloudapps.com/ords/r/oracleverse/interactive-waterfall-bridge-chart/home",
+        "previewImage": "https://raw.githubusercontent.com/OracleUniverse/apex-interactive-waterfall-bridge/main/preview.png"
+      }
+    }
+  }
+}
