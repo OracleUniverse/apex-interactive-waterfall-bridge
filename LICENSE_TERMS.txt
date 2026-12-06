@@ -1,0 +1,37 @@
+XX_WATERFALL_PRO COMMERCIAL LICENSE AGREEMENT (SUMMARY)
+Product : XX_WATERFALL_PRO (Interactive Waterfall & Bridge Pro)
+Licensor: Mohammad Taisir (moh.alquraan@gmail.com | +962 77 743 7216)
+
+1. GRANT OF LICENSE
+Subject to payment of applicable fees, Licensor grants Customer a non-exclusive,
+non-transferable license to install and use the Software in Oracle APEX as follows:
+- Evaluation: Internal testing/POC only for 7 days. Not for production use.
+- Single-App: One (1) production APEX Application ID (plus its non-production dev/UAT copies).
+- Workspace / Enterprise: All APEX applications owned by Customer within the licensed Workspace/Organization.
+- Agency / Partner: Deployment for end-clients only under issued per-client keys or active Agency Plan.
+
+2. RESTRICTIONS
+Customer shall NOT: (a) resell, sublicense, or redistribute the Software as a standalone
+plug-in or competing product; (b) unwrap, decompile, reverse-engineer, or bypass the
+license verification or evaluation watermark; (c) deploy an Evaluation build in production.
+
+3. OWNERSHIP
+Licensor retains all title, copyright, and intellectual property rights in the Software.
+
+4. NO OBLIGATION FOR UPDATES OR SUPPORT
+The Software is licensed following a 7-day evaluation period in which Customer may test and
+verify compatibility in Customer's own environment prior to purchase. Licensor has no
+obligation to provide ongoing maintenance, bug fixes, future Oracle APEX version updates,
+or technical support unless separately agreed in writing.
+
+5. DISCLAIMER OF WARRANTY & NO LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR
+NON-INFRINGEMENT. BY PURCHASING OR USING THE SOFTWARE AFTER THE 7-DAY EVALUATION PERIOD,
+CUSTOMER ASSUMES ALL RISK OF USE AND PERFORMANCE, AND LICENSOR SHALL HAVE NO LIABILITY
+OR RESPONSIBILITY WHATSOEVER FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, OR
+CONSEQUENTIAL DAMAGES, DATA LOSS, OR BUSINESS INTERRUPTION.
+
+6. TERMINATION
+This license terminates automatically upon material breach of Section 1 or 2, upon which
+Customer must cease use and remove the Software from all environments.
