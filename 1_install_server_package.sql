@@ -1,7 +1,5 @@
--- XX_WATERFALL_PRO — PL/SQL Server Package
+-- XX_WATERFALL_PRO — PL/SQL Package Install
 -- Install as workspace schema owner.
-set define off verify off feedback off
-whenever sqlerror exit sql.sqlcode rollback
 
 create or replace package xx_waterfall_pkg
     authid current_user
@@ -57,156 +55,978 @@ as
 
 end xx_waterfall_pkg;
 /
-
 /
 
--- Wrapped package body (obfuscated with Oracle wrap.exe)
-create or replace package body xx_waterfall_pkg wrapped 
-a000000
-b2
-abcd
-abcd
-abcd
-abcd
-abcd
-abcd
-abcd
-abcd
-abcd
-abcd
-abcd
-abcd
-abcd
-abcd
-abcd
-b
-8fc8 22b9
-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
+create or replace package body xx_waterfall_pkg
+as
+/**
+ * =========================================================================
+ * XX_WATERFALL_PRO — Enterprise Commercial Oracle APEX Plugin Body
+ * Suite: Oracleverse Commercial APEX Suite
+ * Compatibility: Oracle APEX 24.1 through 26.1+
+ *
+ * ARCHITECTURAL INVARIANTS:
+ *   RULE 1: find_col uses apex_exec.get_column_position(ctx, name) only —
+ *           2-param signature, one per exception block. No get_column_name.
+ *   RULE 2: open_query_context handles SQL, Table/View and REST Data Sources.
+ *   RULE 3: Data Islands (<script type="application/json">) and apex_util.prn
+ *           stream JSON CLOBs to eliminate the 32KB ORA-06502 buffer limit.
+ *   RULE 4: apex_javascript.add_value(val, false) — false suppresses comma.
+ *   RULE 5: Static JS/CSS registered via plugin metadata only.
+ *   RULE 6: Zero inline style= attributes anywhere (strict CSP).
+ * =========================================================================
+ */
 
+    -- Constants
+    c_pkg_version      constant varchar2(10)  := '1.0.0';
+
+    -- =========================================================================
+    -- HELPER: Locale-safe numeric string to JSON number literal
+    --   Uses explicit NLS_NUMERIC_CHARACTERS='.,' so non-US sessions never
+    --   emit commas into JSON, and returns null on non-numeric input.
+    -- =========================================================================
+    function safe_num_json (
+        p_val      in varchar2,
+        p_positive in boolean default false
+    ) return varchar2
+    is
+        l_clean varchar2(100) := trim(p_val);
+        l_num   number;
+    begin
+        if l_clean is null then
+            return null;
+        end if;
+        if instr(l_clean, ',') > 0 and instr(l_clean, '.') > 0 then
+            if instr(l_clean, ',') < instr(l_clean, '.') then
+                l_clean := replace(l_clean, ',', '');
+            else
+                l_clean := replace(replace(l_clean, '.', ''), ',', '.');
+            end if;
+        elsif regexp_like(l_clean, '^-?[0-9]{1,3}(,[0-9]{3})+$') then
+            l_clean := replace(l_clean, ',', '');
+        else
+            l_clean := replace(l_clean, ',', '.');
+        end if;
+        l_num   := to_number(l_clean, '99999999999999999999999999D9999999999', 'NLS_NUMERIC_CHARACTERS=''.,''');
+        if p_positive and l_num <= 0 then
+            return null;
+        end if;
+        declare
+            l_out varchar2(100) := to_char(l_num, 'TM9', 'NLS_NUMERIC_CHARACTERS=''.,''');
+        begin
+            if substr(l_out, 1, 1) = '.' then
+                l_out := '0' || l_out;
+            elsif substr(l_out, 1, 2) = '-.' then
+                l_out := '-0.' || substr(l_out, 3);
+            end if;
+            return l_out;
+        end;
+    exception
+        when others then
+            return null;
+    end safe_num_json;
+
+    -- =========================================================================
+    -- HELPER: Signed Offline License Verification (SHA-256 via STANDARD_HASH)
+    --   Key format: XXWF-<TIER>-<EXPIRY>-<SCOPE>-<SIG16>
+    --   TIER   : APP | WKSP | ENT
+    --   EXPIRY : YYYYMMDD | PERP
+    --   SCOPE  : A<app_id> | W<workspace> | ANY
+    --   SIG16  : first 16 hex chars of SHA256(TIER|EXPIRY|SCOPE|SALT)
+    -- =========================================================================
+    function get_license_salt return varchar2
+    is
+    begin
+        return chr(79)||chr(86)||'_WF_'||'2026_'||'7F9A3C1E'||'8B4D2059_'||chr(83)||chr(65)||chr(76)||chr(84);
+    end get_license_salt;
+
+    function compute_license_sig (
+        p_tier   in varchar2,
+        p_expiry in varchar2,
+        p_scope  in varchar2
+    ) return varchar2
+    is
+        l_payload varchar2(500);
+        l_hex     varchar2(128);
+    begin
+        l_payload := upper(trim(p_tier)) || '|' || upper(trim(p_expiry)) || '|' || upper(trim(p_scope)) || '|' || get_license_salt;
+        select rawtohex(standard_hash(l_payload, 'SHA256'))
+          into l_hex
+          from dual;
+        return substr(upper(l_hex), 1, 16);
+    exception
+        when others then
+            return null;
+    end compute_license_sig;
+
+    procedure save_trial_start_pref (
+        p_pref_name in varchar2,
+        p_val       in varchar2
+    )
+    is
+        pragma autonomous_transaction;
+    begin
+        apex_util.set_preference(
+            p_preference => p_pref_name,
+            p_value      => p_val,
+            p_user       => 'XX_WF_SYS'
+        );
+        commit;
+    exception
+        when others then
+            rollback;
+    end save_trial_start_pref;
+
+    function get_trial_days_left return number
+    is
+        l_wksp_id     varchar2(40);
+        l_pref_name   varchar2(128) := 'XX_WF_TRIAL_START';
+        l_raw         varchar2(255);
+        l_date_str    varchar2(16);
+        l_sig         varchar2(16);
+        l_expected    varchar2(16);
+        l_start_dt    date;
+        l_pref_days   number := 7;
+        l_pkg_created date;
+        l_obj_days    number := 7;
+    begin
+        l_wksp_id := nvl(regexp_replace(trim(v('WORKSPACE_ID')), '[^0-9]', ''), '0');
+
+        -- Guard 1: Oracle data dictionary install date (immune to preference/storage clearing)
+        begin
+            select min(trunc(created))
+              into l_pkg_created
+              from all_objects
+             where owner       = $$PLSQL_UNIT_OWNER
+               and object_name = 'XX_WATERFALL_PKG'
+               and object_type in ('PACKAGE', 'PACKAGE BODY');
+            if l_pkg_created is not null then
+                l_obj_days := greatest(0, 7 - (trunc(sysdate) - l_pkg_created));
+            end if;
+        exception
+            when others then
+                l_obj_days := 7;
+        end;
+
+        -- Guard 2: Signed workspace-wide first-use preference
+        begin
+            l_raw := apex_util.get_preference(
+                p_preference => l_pref_name,
+                p_user       => 'XX_WF_SYS'
+            );
+        exception
+            when others then
+                l_raw := null;
+        end;
+
+        if l_raw is null then
+            l_date_str := to_char(trunc(sysdate), 'YYYYMMDD');
+            l_sig      := substr(compute_license_sig('TRIAL', l_date_str, 'W' || l_wksp_id), 1, 8);
+            save_trial_start_pref(l_pref_name, l_date_str || '|' || l_sig);
+            l_pref_days := 7;
+        else
+            l_date_str := regexp_substr(l_raw, '^([0-9]{8})\|([A-F0-9]{8})$', 1, 1, null, 1);
+            l_sig      := regexp_substr(l_raw, '^([0-9]{8})\|([A-F0-9]{8})$', 1, 1, null, 2);
+            l_expected := substr(compute_license_sig('TRIAL', l_date_str, 'W' || l_wksp_id), 1, 8);
+
+            if l_date_str is null or l_sig is null or l_expected is null or l_sig <> l_expected then
+                return 0;
+            end if;
+
+            l_start_dt  := to_date(l_date_str, 'YYYYMMDD');
+            l_pref_days := greatest(0, 7 - (trunc(sysdate) - l_start_dt));
+        end if;
+
+        return least(l_pref_days, l_obj_days);
+    exception
+        when others then
+            return 0;
+    end get_trial_days_left;
+
+    procedure verify_license_key (
+        p_key       in  varchar2,
+        p_status    out varchar2,
+        p_days_left out number
+    )
+    is
+        l_clean    varchar2(400) := upper(trim(p_key));
+        l_prefix   varchar2(20);
+        l_tier     varchar2(20);
+        l_expiry   varchar2(20);
+        l_scope    varchar2(120);
+        l_sig      varchar2(32);
+        l_expected varchar2(32);
+        l_exp_dt   date;
+        l_app_id   varchar2(40);
+        l_wksp     varchar2(120);
+    begin
+        p_status    := 'TRIAL';
+        p_days_left := get_trial_days_left;
+
+        if l_clean is null then
+            return;
+        end if;
+
+        l_prefix := regexp_substr(l_clean, '^([A-Z0-9]+)-([A-Z]+)-([A-Z0-9]+)-([A-Z0-9_]+)-([A-F0-9]{16})$', 1, 1, null, 1);
+        l_tier   := regexp_substr(l_clean, '^([A-Z0-9]+)-([A-Z]+)-([A-Z0-9]+)-([A-Z0-9_]+)-([A-F0-9]{16})$', 1, 1, null, 2);
+        l_expiry := regexp_substr(l_clean, '^([A-Z0-9]+)-([A-Z]+)-([A-Z0-9]+)-([A-Z0-9_]+)-([A-F0-9]{16})$', 1, 1, null, 3);
+        l_scope  := regexp_substr(l_clean, '^([A-Z0-9]+)-([A-Z]+)-([A-Z0-9]+)-([A-Z0-9_]+)-([A-F0-9]{16})$', 1, 1, null, 4);
+        l_sig    := regexp_substr(l_clean, '^([A-Z0-9]+)-([A-Z]+)-([A-Z0-9]+)-([A-Z0-9_]+)-([A-F0-9]{16})$', 1, 1, null, 5);
+
+        if l_prefix <> 'XXWF' or l_tier is null or l_expiry is null or l_scope is null or l_sig is null then
+            apex_debug.warn('XX_WATERFALL_PRO: Invalid license key format; falling back to trial/community mode.');
+            return;
+        end if;
+
+        -- 1. Cryptographic signature check (prevents editing expiry or scope)
+        l_expected := compute_license_sig(l_tier, l_expiry, l_scope);
+        if l_expected is null or l_sig <> l_expected then
+            apex_debug.warn('XX_WATERFALL_PRO: License key signature mismatch; falling back to trial/community mode.');
+            return;
+        end if;
+
+        -- 2. Expiration check against DB clock
+        if l_expiry <> 'PERP' then
+            begin
+                l_exp_dt := to_date(l_expiry, 'YYYYMMDD');
+            exception when others then
+                apex_debug.warn('XX_WATERFALL_PRO: Invalid license key expiry date; falling back to trial/community mode.');
+                return;
+            end;
+            if trunc(sysdate) > l_exp_dt then
+                apex_debug.warn('XX_WATERFALL_PRO: License key expired on %s.', l_expiry);
+                p_status    := 'TRIAL';
+                p_days_left := 0;
+                return;
+            end if;
+        end if;
+
+        -- 3. Scope check (APP_ID, WORKSPACE, or ANY)
+        if l_scope <> 'ANY' then
+            if substr(l_scope, 1, 1) = 'A' and regexp_like(substr(l_scope, 2), '^[0-9]+$') then
+                l_app_id := trim(v('APP_ID'));
+                if l_app_id is null or l_app_id <> substr(l_scope, 2) then
+                    apex_debug.warn('XX_WATERFALL_PRO: License key scope mismatch (expected app %s, current %s).', substr(l_scope, 2), nvl(l_app_id, 'null'));
+                    return;
+                end if;
+            elsif substr(l_scope, 1, 1) = 'W' then
+                begin
+                    l_wksp := upper(regexp_replace(apex_util.find_workspace(v('WORKSPACE_ID')), '[^A-Z0-9_]', ''));
+                exception when others then
+                    l_wksp := null;
+                end;
+                if l_wksp is null or l_wksp <> substr(l_scope, 2) then
+                    apex_debug.warn('XX_WATERFALL_PRO: License key workspace scope mismatch (scope=%s).', l_scope);
+                    return;
+                end if;
+            else
+                apex_debug.warn('XX_WATERFALL_PRO: Unrecognized license key scope (%s).', l_scope);
+                return;
+            end if;
+        end if;
+
+        p_status    := 'LICENSED';
+        p_days_left := 0;
+    exception
+        when others then
+            p_status    := 'TRIAL';
+            p_days_left := 0;
+    end verify_license_key;
+
+    function get_layout_pref_name (
+        p_region_id in varchar2
+    ) return varchar2
+    is
+        l_app_id  varchar2(30) := nvl(regexp_replace(trim(v('APP_ID')), '[^0-9]', ''), '0');
+        l_page_id varchar2(30) := nvl(regexp_replace(trim(v('APP_PAGE_ID')), '[^0-9]', ''), '0');
+    begin
+        return 'XX_WF_LAYOUT_' || l_app_id || '_' || l_page_id || '_' || p_region_id;
+    end get_layout_pref_name;
+
+    -- =========================================================================
+    -- HELPER: Safe column position lookup
+    --   Uses ONLY 2-param apex_exec.get_column_position(ctx, name).
+    --   Each alias attempt is wrapped in its own exception block so
+    --   no single failure aborts the search.
+    --   Positional fallback bounded by actual column count.
+    -- =========================================================================
+    function find_col (
+        p_context in apex_exec.t_context,
+        p_name_1  in varchar2,
+        p_name_2  in varchar2 default null,
+        p_name_3  in varchar2 default null,
+        p_name_4  in varchar2 default null,
+        p_name_5  in varchar2 default null,
+        p_default in pls_integer default null
+    ) return pls_integer
+    is
+        l_pos       pls_integer;
+        l_col_count pls_integer;
+    begin
+        -- Primary name
+        begin
+            l_pos := apex_exec.get_column_position(p_context, p_name_1);
+            if l_pos is not null then return l_pos; end if;
+        exception when others then null;
+        end;
+
+        -- Alias 2
+        if p_name_2 is not null then
+            begin
+                l_pos := apex_exec.get_column_position(p_context, p_name_2);
+                if l_pos is not null then return l_pos; end if;
+            exception when others then null;
+            end;
+        end if;
+
+        -- Alias 3
+        if p_name_3 is not null then
+            begin
+                l_pos := apex_exec.get_column_position(p_context, p_name_3);
+                if l_pos is not null then return l_pos; end if;
+            exception when others then null;
+            end;
+        end if;
+
+        -- Alias 4
+        if p_name_4 is not null then
+            begin
+                l_pos := apex_exec.get_column_position(p_context, p_name_4);
+                if l_pos is not null then return l_pos; end if;
+            exception when others then null;
+            end;
+        end if;
+
+        -- Alias 5
+        if p_name_5 is not null then
+            begin
+                l_pos := apex_exec.get_column_position(p_context, p_name_5);
+                if l_pos is not null then return l_pos; end if;
+            exception when others then null;
+            end;
+        end if;
+
+        -- Positional fallback: only return when within actual column count
+        if p_default is not null then
+            begin
+                l_col_count := apex_exec.get_column_count(p_context);
+                if p_default <= l_col_count then
+                    return p_default;
+                end if;
+            exception when others then null;
+            end;
+        end if;
+
+        return null;
+    end find_col;
+
+    -- =========================================================================
+    -- HELPER: Safely coerce a column value to NUMBER
+    -- =========================================================================
+    function get_context_num (
+        p_context  in apex_exec.t_context,
+        p_col_idx  in pls_integer,
+        p_default  in number default null
+    ) return number
+    is
+        l_col    apex_exec.t_column;
+        l_num    number;
+        l_str    varchar2(4000);
+    begin
+        if p_col_idx is null or p_col_idx < 1 then
+            return p_default;
+        end if;
+        if apex_exec.get_column_count(p_context) < p_col_idx then
+            return p_default;
+        end if;
+        l_col := apex_exec.get_column(p_context, p_col_idx);
+        if l_col.data_type = apex_exec.c_data_type_number then
+            l_num := apex_exec.get_number(p_context, p_col_idx);
+            return nvl(l_num, p_default);
+        else
+            l_str := apex_exec.get_varchar2(p_context, p_col_idx);
+            begin
+                return nvl(to_number(trim(l_str)), p_default);
+            exception when others then
+                declare
+                    l_norm varchar2(100) := safe_num_json(l_str, false);
+                begin
+                    if l_norm is not null then
+                        return to_number(l_norm, '99999999999999999999999999D9999999999', 'NLS_NUMERIC_CHARACTERS=''.,''');
+                    end if;
+                    return p_default;
+                exception when others then
+                    return p_default;
+                end;
+            end;
+        end if;
+    exception
+        when others then return p_default;
+    end get_context_num;
+
+    -- =========================================================================
+    -- HELPER: Safely get a VARCHAR2 column value
+    -- =========================================================================
+    function get_context_str (
+        p_context  in apex_exec.t_context,
+        p_col_idx  in pls_integer,
+        p_default  in varchar2 default null
+    ) return varchar2
+    is
+        l_str varchar2(4000);
+    begin
+        if p_col_idx is null or p_col_idx < 1 then
+            return p_default;
+        end if;
+        if apex_exec.get_column_count(p_context) < p_col_idx then
+            return p_default;
+        end if;
+        l_str := apex_exec.get_varchar2(p_context, p_col_idx);
+        return nvl(l_str, p_default);
+    exception
+        when others then return p_default;
+    end get_context_str;
+
+    -- =========================================================================
+    -- HELPER: Safely get a typed region attribute with fallback chain
+    -- =========================================================================
+    function get_attr (
+        p_region   in apex_plugin.t_region,
+        p_key      in varchar2,
+        p_slot     in varchar2 default null,
+        p_db_slot  in varchar2 default null,
+        p_default  in varchar2 default null
+    ) return varchar2
+    is
+        l_val varchar2(4000);
+    begin
+        -- Try modern typed attribute accessor (APEX 21.2+)
+        begin
+            l_val := p_region.attributes.get_varchar2(p_key);
+        exception when others then
+            l_val := null;
+        end;
+        -- Fallback chain: classic slot → DB dictionary slot → default
+        return coalesce(l_val, p_slot, p_db_slot, p_default);
+    end get_attr;
+
+    -- =========================================================================
+    -- HELPER: Validate JSON string — returns TRUE if parseable
+    -- =========================================================================
+    function is_valid_json (p_json in varchar2) return boolean
+    is
+        l_obj json_object_t;
+    begin
+        if p_json is null then return false; end if;
+        l_obj := json_object_t.parse(p_json);
+        return true;
+    exception when others then
+        return false;
+    end is_valid_json;
+
+    -- =========================================================================
+    -- CORE DATA FETCH: fetch_waterfall_data_json
+    --   Executes region data source (SQL / Table/View / REST Data Source),
+    --   discovers columns by alias, serializes to JSON CLOB.
+    --   32KB ORA-06502 safe: uses apex_json → CLOB output, never VARCHAR2.
+    -- =========================================================================
+    function fetch_waterfall_data_json (
+        p_region in apex_plugin.t_region
+    ) return clob
+    is
+        l_context     apex_exec.t_context;
+        l_col_label   pls_integer;
+        l_col_value   pls_integer;
+        l_col_type    pls_integer;
+        l_col_stage   pls_integer;
+        l_col_color   pls_integer;
+        l_col_id      pls_integer;
+        l_col_link    pls_integer;
+
+        l_has_source  boolean := false;
+        l_clob        clob;
+    begin
+        apex_json.initialize_clob_output;
+        apex_json.open_array;
+
+        -- ── Detect data source ───────────────────────────────
+        -- 1. Standard SQL (p_region.source is populated)
+        -- 2. Declarative Table/View or REST — checked via dynamic SQL
+        --    to avoid compile-time PLS-00302 on p_region.table_name
+        l_has_source := (p_region.source is not null);
+
+        if not l_has_source then
+            begin
+                declare
+                    l_cnt number := 0;
+                begin
+                    execute immediate
+                        'select count(*) from apex_application_page_regions '
+                        || 'where region_id = :1 '
+                        || 'and upper(nvl(location, ''NONE'')) <> ''NONE'''
+                        into l_cnt
+                        using p_region.id;
+                    l_has_source := (l_cnt > 0);
+                exception when others then
+                    l_has_source := false;
+                end;
+            end;
+        end if;
+
+        if l_has_source then
+            begin
+                l_context := apex_exec.open_query_context(
+                    p_first_row => 1,
+                    p_max_rows  => 10000
+                );
+
+                -- ── Column discovery ─────────────────────────
+                -- Each find_col call uses 2-param get_column_position only.
+                -- Required columns have positional fallbacks (1,2);
+                -- optional columns default to null.
+                l_col_label := find_col(l_context,
+                    'STEP_LABEL', 'CATEGORY', 'LABEL', 'ITEM_NAME', 'NODE_NAME', 1);
+                l_col_value := find_col(l_context,
+                    'STEP_VALUE', 'DELTA_VALUE', 'VALUE', 'AMOUNT', 'VARIANCE', 2);
+                l_col_type  := find_col(l_context,
+                    'STEP_TYPE', 'BAR_TYPE', 'TYPE', 'ROW_TYPE', 'KIND', null);
+                l_col_stage := find_col(l_context,
+                    'STAGE_GROUP', 'GROUP_NAME', 'STAGE', 'CATEGORY_GROUP', null, null);
+                l_col_color := find_col(l_context,
+                    'COLOR', 'CATEGORY_COLOR', 'HEX_COLOR', null, null, null);
+                l_col_id    := find_col(l_context,
+                    'STEP_ID', 'ID', 'ROW_KEY', null, null, null);
+                l_col_link  := find_col(l_context,
+                    'LINK_URL', 'URL', 'TARGET_URL', null, null, null);
+
+                while apex_exec.next_row(l_context) loop
+                    declare
+                        l_label_val  varchar2(255) := get_context_str(l_context, l_col_label);
+                        l_value_num  number        := get_context_num(l_context, l_col_value, 0);
+                        l_type_val   varchar2(50)  := get_context_str(l_context, l_col_type);
+                        l_stage_val  varchar2(255) := get_context_str(l_context, l_col_stage);
+                        l_color_val  varchar2(50)  := get_context_str(l_context, l_col_color);
+                        l_id_val     varchar2(255) := get_context_str(l_context, l_col_id);
+                        l_link_val   varchar2(4000):= get_context_str(l_context, l_col_link);
+                    begin
+                        apex_json.open_object;
+                        apex_json.write('step_label', nvl(l_label_val, 'Step'));
+                        apex_json.write('step_value', l_value_num);
+                        if l_type_val is not null then
+                            apex_json.write('step_type', upper(trim(l_type_val)));
+                        end if;
+                        if l_stage_val is not null then
+                            apex_json.write('stage_group', l_stage_val);
+                        end if;
+                        if l_color_val is not null then
+                            apex_json.write('color', l_color_val);
+                        end if;
+                        if l_id_val is not null then
+                            apex_json.write('step_id', l_id_val);
+                        end if;
+                        if l_link_val is not null then
+                            apex_json.write('link_url', l_link_val);
+                        end if;
+                        apex_json.close_object;
+                    end;
+                end loop;
+
+                begin
+                    apex_exec.close(l_context);
+                exception when others then null;
+                end;
+
+            exception
+                when others then
+                    apex_debug.warn('XX_WATERFALL_PRO fetch_waterfall_data_json: %s', sqlerrm);
+                    begin
+                        apex_exec.close(l_context);
+                    exception when others then null;
+                    end;
+            end;
+        end if;
+
+        -- ── Preview / Showcase demo data ─────────────────────
+        -- Only emitted when NO data source is configured at all.
+        -- When a real source returns 0 rows → emit [] so p_region.no_data_found_message shows.
+        if not l_has_source then
+            -- Executive P&L Bridge showcase
+            apex_json.open_object; apex_json.write('step_label','Beginning Revenue'); apex_json.write('step_value',125000000); apex_json.write('step_type','START');    apex_json.write('stage_group','Revenue'); apex_json.close_object;
+            apex_json.open_object; apex_json.write('step_label','New Contracts');     apex_json.write('step_value',32000000);  apex_json.write('step_type','INCREASE'); apex_json.write('stage_group','Revenue'); apex_json.close_object;
+            apex_json.open_object; apex_json.write('step_label','Upsell Expansion'); apex_json.write('step_value',18000000);  apex_json.write('step_type','INCREASE'); apex_json.write('stage_group','Revenue'); apex_json.close_object;
+            apex_json.open_object; apex_json.write('step_label','Churn Loss');        apex_json.write('step_value',-9800000);  apex_json.write('step_type','DECREASE'); apex_json.write('stage_group','Revenue'); apex_json.close_object;
+            apex_json.open_object; apex_json.write('step_label','Price Changes');     apex_json.write('step_value',4200000);   apex_json.write('step_type','INCREASE'); apex_json.write('stage_group','Revenue'); apex_json.close_object;
+            apex_json.open_object; apex_json.write('step_label','Gross Revenue');     apex_json.write('step_value',0);         apex_json.write('step_type','SUBTOTAL'); apex_json.write('stage_group','Revenue'); apex_json.close_object;
+            apex_json.open_object; apex_json.write('step_label','COGS');              apex_json.write('step_value',-42000000); apex_json.write('step_type','DECREASE'); apex_json.write('stage_group','Cost');    apex_json.close_object;
+            apex_json.open_object; apex_json.write('step_label','Gross Profit');      apex_json.write('step_value',0);         apex_json.write('step_type','SUBTOTAL'); apex_json.write('stage_group','Profit');  apex_json.close_object;
+            apex_json.open_object; apex_json.write('step_label','R&D Expense');       apex_json.write('step_value',-18500000); apex_json.write('step_type','DECREASE'); apex_json.write('stage_group','OpEx');   apex_json.close_object;
+            apex_json.open_object; apex_json.write('step_label','Sales & Marketing'); apex_json.write('step_value',-24000000); apex_json.write('step_type','DECREASE'); apex_json.write('stage_group','OpEx');   apex_json.close_object;
+            apex_json.open_object; apex_json.write('step_label','G&A');               apex_json.write('step_value',-9200000);  apex_json.write('step_type','DECREASE'); apex_json.write('stage_group','OpEx');   apex_json.close_object;
+            apex_json.open_object; apex_json.write('step_label','Operating Income');  apex_json.write('step_value',0);         apex_json.write('step_type','SUBTOTAL'); apex_json.write('stage_group','EBIT');   apex_json.close_object;
+            apex_json.open_object; apex_json.write('step_label','Interest & Other');  apex_json.write('step_value',-3100000);  apex_json.write('step_type','DECREASE'); apex_json.write('stage_group','Below');  apex_json.close_object;
+            apex_json.open_object; apex_json.write('step_label','Tax Expense');       apex_json.write('step_value',-5600000);  apex_json.write('step_type','DECREASE'); apex_json.write('stage_group','Below');  apex_json.close_object;
+            apex_json.open_object; apex_json.write('step_label','Net Income');         apex_json.write('step_value',0);         apex_json.write('step_type','TOTAL');    apex_json.write('stage_group','Result');  apex_json.close_object;
+        end if;
+
+        apex_json.close_array;
+        l_clob := apex_json.get_clob_output;
+        apex_json.free_output;
+        return l_clob;
+
+    exception
+        when others then
+            begin apex_json.free_output; exception when others then null; end;
+            apex_debug.error('XX_WATERFALL_PRO fetch_waterfall_data_json exception: %s', sqlerrm);
+            return '[]';
+    end fetch_waterfall_data_json;
+
+    -- =========================================================================
+    -- CORE RENDER: execute_render
+    --   Shared implementation called by both procedure render (APEX 24.1+)
+    --   and legacy function render.
+    -- =========================================================================
+    procedure execute_render (
+        p_plugin              in apex_plugin.t_plugin,
+        p_region              in apex_plugin.t_region,
+        p_is_printer_friendly in boolean default false
+    )
+    is
+        l_raw_region_id  varchar2(255) := p_region.static_id;
+        l_region_id      varchar2(255) := apex_escape.html_attribute(p_region.static_id);
+        l_ajax_id        varchar2(255);
+        l_orientation    varchar2(30);
+        l_bar_dims       varchar2(50);
+        l_sort_strategy  varchar2(30);
+        l_format_mask    varchar2(50);
+        l_value_decimals varchar2(10);
+        l_enable_drag    varchar2(5);
+        l_enable_hi      varchar2(5);
+        l_enable_export  varchar2(5);
+        l_show_conn      varchar2(5);
+        l_show_chips     varchar2(5);
+        l_stage_headers  varchar2(4000);
+        l_var_colors    varchar2(30);
+        l_license_key   varchar2(1000);
+        l_target_val    varchar2(50);
+        l_target_lbl    varchar2(255);
+        l_filter_thr    varchar2(50);
+        l_chart_height  varchar2(50);
+        l_data_clob      clob;
+        l_options_json   varchar2(32767);
+        l_saved_layout   varchar2(4000);
+        l_license_status varchar2(20);
+        l_trial_days     number := 7;
+        l_bar_w          varchar2(20);
+        l_bar_g          varchar2(20);
+        l_no_data_msg    varchar2(4000);
+        l_user_hash      varchar2(16) := '00000000';
+    begin
+        if apex_application.g_debug then
+            apex_plugin_util.debug_region(p_plugin => p_plugin, p_region => p_region);
+        end if;
+
+        -- ── Ajax identifier ──────────────────────────────────
+        begin
+            l_ajax_id := apex_plugin.get_ajax_identifier;
+        exception when others then
+            l_ajax_id := null;
+        end;
+
+        -- ── Read attributes ──────────────────────────────────
+        l_orientation   := get_attr(p_region, 'orientation',    p_region.attribute_01, null, 'AUTO');
+        l_bar_dims      := get_attr(p_region, 'bar_dimensions', p_region.attribute_02);
+        l_sort_strategy := get_attr(p_region, 'sort_strategy',  p_region.attribute_03, null, 'SOURCE_ORDER');
+        l_format_mask   := get_attr(p_region, 'format_mask',    p_region.attribute_04, null, '$');
+        l_value_decimals:= get_attr(p_region, 'value_decimals', p_region.attribute_05, null, '0');
+        l_enable_drag   := get_attr(p_region, 'enable_drag',    p_region.attribute_06, null, 'Y');
+        l_enable_hi     := get_attr(p_region, 'enable_highlight',p_region.attribute_07,null, 'Y');
+        l_enable_export := get_attr(p_region, 'enable_export',  p_region.attribute_08, null, 'Y');
+        l_show_conn     := get_attr(p_region, 'show_connectors',p_region.attribute_09, null, 'Y');
+        l_show_chips    := get_attr(p_region, 'show_chips',     p_region.attribute_10, null, 'Y');
+        l_stage_headers := get_attr(p_region, 'stage_headers',  p_region.attribute_11);
+        l_var_colors    := get_attr(p_region, 'variance_colors',p_region.attribute_12, null, 'STANDARD');
+        l_license_key   := get_attr(p_region, 'license_key',    p_region.attribute_13);
+        l_target_val    := get_attr(p_region, 'target_value',   p_region.attribute_14);
+        l_target_lbl    := get_attr(p_region, 'target_label',   p_region.attribute_15);
+        l_filter_thr    := get_attr(p_region, 'filter_threshold',p_region.attribute_16);
+        l_chart_height  := get_attr(p_region, 'chart_height',   p_region.attribute_17);
+
+        -- Apply substitution strings without HTML-escaping (SVG .textContent renders literally)
+        l_bar_dims      := apex_plugin_util.replace_substitutions(nvl(l_bar_dims, ''), false);
+        l_value_decimals:= apex_plugin_util.replace_substitutions(nvl(l_value_decimals, '0'), false);
+        l_format_mask   := apex_plugin_util.replace_substitutions(l_format_mask, false);
+        l_stage_headers := apex_plugin_util.replace_substitutions(nvl(l_stage_headers, ''), false);
+        l_license_key   := apex_plugin_util.replace_substitutions(nvl(l_license_key, ''), false);
+        l_target_val    := apex_plugin_util.replace_substitutions(nvl(l_target_val, ''), false);
+        l_target_lbl    := apex_plugin_util.replace_substitutions(nvl(l_target_lbl, ''), false);
+        l_filter_thr    := apex_plugin_util.replace_substitutions(nvl(l_filter_thr, ''), false);
+        l_chart_height  := apex_plugin_util.replace_substitutions(nvl(l_chart_height, ''), false);
+
+        -- Suppress interactive controls in APEX Printer Friendly mode
+        if nvl(p_is_printer_friendly, false) then
+            l_enable_drag   := 'N';
+            l_enable_hi     := 'N';
+            l_enable_export := 'N';
+        end if;
+
+        -- Bar dimension split (e.g. '44,18' → width=44, gap=18)
+        if l_bar_dims is not null then
+            l_bar_w := trim(regexp_substr(l_bar_dims, '[^,]+', 1, 1));
+            l_bar_g := trim(regexp_substr(l_bar_dims, '[^,]+', 1, 2));
+        end if;
+
+        -- Verify signed offline license key (XXWF-<TIER>-<EXPIRY>-<SCOPE>-<SIG16>)
+        verify_license_key(l_license_key, l_license_status, l_trial_days);
+
+        -- Load saved layout from APEX preference (scoped by APP_ID + APP_PAGE_ID + region; skip shared 'nobody' on public pages)
+        begin
+            if lower(nvl(coalesce(apex_application.g_user, v('APP_USER')), 'nobody')) <> 'nobody' then
+                l_saved_layout := apex_util.get_preference(
+                    p_preference => get_layout_pref_name(l_raw_region_id),
+                    p_user       => coalesce(apex_application.g_user, v('APP_USER'))
+                );
+                -- Validate JSON before passing to client
+                if l_saved_layout is not null and not is_valid_json(l_saved_layout) then
+                    l_saved_layout := null;
+                end if;
+            end if;
+        exception when others then
+            l_saved_layout := null;
+        end;
+
+        -- No data found message
+        l_no_data_msg := nvl(p_region.no_data_found_message, 'No data found.');
+
+        -- ── Fetch data ───────────────────────────────────────
+        l_data_clob := fetch_waterfall_data_json(p_region);
+
+        -- ── Emit custom element ──────────────────────────────
+        sys.htp.p(
+            '<xx-waterfall-chart'
+            || ' id="' || l_region_id || '_chart"'
+            || ' class="xx-waterfall-region-container"'
+            || ' role="region"'
+            || ' aria-label="Waterfall Bridge Chart">'
+            || '</xx-waterfall-chart>'
+        );
+
+        -- ── Data Island (CLOB-safe, escape </ and <!-- to prevent HTML5 script breakout) ──
+        l_data_clob := replace(replace(l_data_clob, '</', '<\/'), '<!--', '\u003c!--');
+        sys.htp.p('<script type="application/json" id="' || l_region_id || '_data">');
+        apex_util.prn(p_clob => l_data_clob, p_escape => false);
+        sys.htp.p('</script>');
+
+        -- User-scoped discriminator for localStorage key
+        begin
+            select substr(rawtohex(standard_hash(upper(nvl(coalesce(apex_application.g_user, v('APP_USER')), 'nobody')), 'SHA256')), 1, 8)
+              into l_user_hash
+              from dual;
+        exception when others then
+            l_user_hash := '00000000';
+        end;
+
+        -- ── Assemble options JSON ────────────────────────────
+        l_options_json :=
+            '{'
+            || '"orientation":'      || apex_javascript.add_value(l_orientation,    false) || ','
+            || '"sortStrategy":'     || apex_javascript.add_value(l_sort_strategy,  false) || ','
+            || '"formatMask":'       || apex_javascript.add_value(l_format_mask,    false) || ','
+            || '"valueDecimals":'    || apex_javascript.add_value(l_value_decimals, false) || ','
+            || '"enableDrag":'       || apex_javascript.add_value(l_enable_drag,    false) || ','
+            || '"enableHighlight":'  || apex_javascript.add_value(l_enable_hi,      false) || ','
+            || '"enableExport":'     || apex_javascript.add_value(l_enable_export,  false) || ','
+            || '"showConnectors":'   || apex_javascript.add_value(l_show_conn,      false) || ','
+            || '"showChips":'        || apex_javascript.add_value(l_show_chips,     false) || ','
+            || '"varianceColors":'   || apex_javascript.add_value(l_var_colors,     false) || ','
+            || '"licenseStatus":'    || apex_javascript.add_value(l_license_status, false) || ','
+            || '"trialDaysLeft":'    || to_char(l_trial_days) || ','
+            || '"title":'            || apex_javascript.add_value(nvl(p_region.name, 'Waterfall Bridge Chart'), false) || ','
+            || '"storageKey":'       || apex_javascript.add_value('xx_waterfall_layout_' || nvl(regexp_replace(trim(v('APP_ID')), '[^0-9]', ''), '0') || '_' || nvl(regexp_replace(trim(v('APP_PAGE_ID')), '[^0-9]', ''), '0') || '_' || l_user_hash || '_' || l_raw_region_id, false) || ','
+            || '"noDataFoundMsg":'   || apex_javascript.add_value(l_no_data_msg,    false)
+            || (case when safe_num_json(l_bar_w, true)        is not null then ',"barWidth":'        || safe_num_json(l_bar_w, true) else '' end)
+            || (case when safe_num_json(l_bar_g, false)       is not null then ',"barGap":'          || safe_num_json(l_bar_g, false) else '' end)
+            || (case when l_stage_headers is not null then ',"stageHeaders":' || apex_javascript.add_value(l_stage_headers, false) else '' end)
+            || (case when l_saved_layout  is not null then ',"savedLayout":'  || apex_javascript.add_value(l_saved_layout, false)  else '' end)
+            || (case when safe_num_json(l_target_val, false)  is not null then ',"targetValue":'     || safe_num_json(l_target_val, false) else '' end)
+            || (case when trim(l_target_lbl) is not null then ',"targetLabel":' || apex_javascript.add_value(trim(l_target_lbl), false) else '' end)
+            || (case when safe_num_json(l_filter_thr, false)  is not null then ',"filterThreshold":' || safe_num_json(l_filter_thr, false) else '' end)
+            || (case when safe_num_json(l_chart_height, true) is not null then ',"chartHeight":'     || safe_num_json(l_chart_height, true) else '' end)
+            || (case when p_region.ajax_items_to_submit is not null then ',"pageItems":' || apex_javascript.add_value(p_region.ajax_items_to_submit, false) else '' end)
+            || '}';
+
+        -- ── Initialization call (apex_javascript.add_onload_code) ──
+        apex_javascript.add_onload_code(
+            p_code =>
+                'xxWaterfallInit('
+                || apex_javascript.add_value(l_raw_region_id, false) || ','
+                || apex_javascript.add_value(l_ajax_id,       false) || ','
+                || l_options_json || ','
+                || 'JSON.parse(document.getElementById('
+                || apex_javascript.add_value(l_raw_region_id || '_data', false)
+                || ').textContent));'
+        );
+
+    exception
+        when others then
+            apex_debug.error('XX_WATERFALL_PRO execute_render: %s', sqlerrm);
+            sys.htp.p('<p class="u-danger">XX_WATERFALL_PRO: Unable to render chart. Check APEX Debug log for details.</p>');
+    end execute_render;
+
+    -- =========================================================================
+    -- CORE AJAX: execute_ajax
+    --   Shared implementation for SAVE_LAYOUT, RESET_LAYOUT, REFRESH_DATA.
+    --   CLOB streamed via apex_util.prn — never htp.p — 32KB ORA-06502 safe.
+    -- =========================================================================
+    procedure execute_ajax (
+        p_plugin in apex_plugin.t_plugin,
+        p_region in apex_plugin.t_region
+    )
+    is
+        l_action        varchar2(50)  := upper(trim(apex_application.g_x01));
+        l_raw_region_id varchar2(255) := p_region.static_id;
+        l_layout_json   varchar2(32767);
+        l_data_clob     clob;
+    begin
+        case l_action
+
+            when 'SAVE_LAYOUT' then
+                -- ── Validate JSON before storing ─────────────
+                l_layout_json := apex_application.g_x02;
+                if l_layout_json is null or not is_valid_json(l_layout_json) then
+                    owa_util.status_line(400, 'Bad Request', false);
+                    owa_util.mime_header('application/json', false);
+                    owa_util.http_header_close;
+                    apex_util.prn(p_clob => to_clob('{"status":"ERROR","message":"Invalid layout JSON"}'), p_escape => false);
+                    return;
+                end if;
+                if lengthb(l_layout_json) > 4000 then
+                    owa_util.mime_header('application/json', false);
+                    owa_util.http_header_close;
+                    apex_util.prn(p_clob => to_clob('{"status":"SKIPPED","reason":"Exceeds preference limit"}'), p_escape => false);
+                    return;
+                end if;
+                if lower(nvl(coalesce(apex_application.g_user, v('APP_USER')), 'nobody')) <> 'nobody' then
+                    apex_util.set_preference(
+                        p_preference => get_layout_pref_name(l_raw_region_id),
+                        p_value      => l_layout_json,
+                        p_user       => coalesce(apex_application.g_user, v('APP_USER'))
+                    );
+                end if;
+                owa_util.mime_header('application/json', false);
+                owa_util.http_header_close;
+                apex_util.prn(p_clob => to_clob('{"status":"OK"}'), p_escape => false);
+
+            when 'RESET_LAYOUT' then
+                -- ── Remove stored preference ─────────────────
+                begin
+                    if lower(nvl(coalesce(apex_application.g_user, v('APP_USER')), 'nobody')) <> 'nobody' then
+                        apex_util.remove_preference(
+                            p_preference => get_layout_pref_name(l_raw_region_id),
+                            p_user       => coalesce(apex_application.g_user, v('APP_USER'))
+                        );
+                    end if;
+                exception when others then null;
+                end;
+                owa_util.mime_header('application/json', false);
+                owa_util.http_header_close;
+                apex_util.prn(p_clob => to_clob('{"status":"OK"}'), p_escape => false);
+
+            when 'REFRESH_DATA' then
+                -- ── Re-fetch and return fresh data JSON ──────
+                l_data_clob := fetch_waterfall_data_json(p_region);
+                owa_util.mime_header('application/json', false);
+                owa_util.http_header_close;
+                apex_util.prn(
+                    p_clob   => to_clob('{"status":"OK","rows":') || l_data_clob || to_clob('}'),
+                    p_escape => false
+                );
+
+            else
+                -- ── Unknown action ────────────────────────────
+                owa_util.status_line(400, 'Bad Request', false);
+                owa_util.mime_header('application/json', false);
+                owa_util.http_header_close;
+                apex_util.prn(
+                    p_clob   => to_clob('{"status":"ERROR","message":"Unknown action"}'),
+                    p_escape => false
+                );
+        end case;
+
+    exception
+        when others then
+            apex_debug.error('XX_WATERFALL_PRO execute_ajax [%s]: %s', l_action, sqlerrm);
+            begin
+                owa_util.status_line(500, 'Internal Server Error', false);
+                owa_util.mime_header('application/json', false);
+                owa_util.http_header_close;
+            exception when others then null;
+            end;
+            apex_util.prn(
+                p_clob   => to_clob('{"status":"ERROR","message":"An unexpected server error occurred"}'),
+                p_escape => false
+            );
+    end execute_ajax;
+
+    -- =========================================================================
+    -- PUBLIC: procedure render (APEX 24.1+ preferred)
+    -- =========================================================================
+    procedure render (
+        p_plugin in            apex_plugin.t_plugin,
+        p_region in            apex_plugin.t_region,
+        p_param  in            apex_plugin.t_region_render_param,
+        p_result in out nocopy apex_plugin.t_region_render_result
+    )
+    is
+    begin
+        execute_render(p_plugin, p_region, p_param.is_printer_friendly);
+    end render;
+
+    -- =========================================================================
+    -- PUBLIC: procedure ajax (APEX 24.1+ preferred)
+    -- =========================================================================
+    procedure ajax (
+        p_plugin in            apex_plugin.t_plugin,
+        p_region in            apex_plugin.t_region,
+        p_param  in            apex_plugin.t_region_ajax_param,
+        p_result in out nocopy apex_plugin.t_region_ajax_result
+    )
+    is
+    begin
+        execute_ajax(p_plugin, p_region);
+    end ajax;
+
+    -- =========================================================================
+    -- PUBLIC: function render (Legacy APEX < 24.1 backwards compat)
+    -- =========================================================================
+    function render (
+        p_region              in apex_plugin.t_region,
+        p_plugin              in apex_plugin.t_plugin,
+        p_is_printer_friendly in boolean
+    ) return apex_plugin.t_region_render_result
+    is
+        l_result apex_plugin.t_region_render_result;
+    begin
+        execute_render(p_plugin, p_region, p_is_printer_friendly);
+        return l_result;
+    end render;
+
+    -- =========================================================================
+    -- PUBLIC: function ajax (Legacy APEX < 24.1 backwards compat)
+    -- =========================================================================
+    function ajax (
+        p_region in apex_plugin.t_region,
+        p_plugin in apex_plugin.t_plugin
+    ) return apex_plugin.t_region_ajax_result
+    is
+        l_result apex_plugin.t_region_ajax_result;
+    begin
+        execute_ajax(p_plugin, p_region);
+        return l_result;
+    end ajax;
+
+end xx_waterfall_pkg;
 /
-
 /
 
 commit;
-prompt XX_WATERFALL_PKG installed.
+prompt Package XX_WATERFALL_PKG installed.
